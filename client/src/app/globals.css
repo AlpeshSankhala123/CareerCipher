@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply antialiased bg-[#0c0a1d] text-white; }
+}
+
+@layer components {
+  .ai-card {
+    @apply bg-white/[0.04] backdrop-blur-xl border border-white/[0.08] rounded-2xl;
+  }
+  .ai-input {
+    @apply w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white
+           placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-ai-500/40 focus:border-ai-500/50;
+  }
+  .ai-btn {
+    @apply bg-gradient-to-r from-ai-600 to-purple-500 hover:from-ai-500 hover:to-purple-400
+           text-white font-semibold px-6 py-3 rounded-xl transition-all shadow-lg shadow-ai-500/25
+           hover:shadow-ai-500/40 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .ai-tag { @apply text-xs font-medium px-3 py-1 rounded-full; }
+  .ai-tag-match { @apply ai-tag bg-emerald-500/15 text-emerald-400 border border-emerald-500/20; }
+  .ai-tag-miss { @apply ai-tag bg-red-500/15 text-red-400 border border-red-500/20; }
+}

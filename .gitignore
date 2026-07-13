@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+client/.next/
+client/out/
+server/dist/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Uploads
+uploads/
+server/uploads/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Next.js
+.next/
+out/
+
+# Deployment
+.vercel/
